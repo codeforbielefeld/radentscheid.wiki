@@ -10,3 +10,4 @@
 4. Wie oft werden ALKIS Daten aktualisiert?
 5. Inwiefern unterscheiden sich Daten zu Verkehrsflächen aus ALKIS zu Daten aus ATKIS
 6. Wie können solche öffentlich zugänglichen Daten weiterverwendet oder geändert werden?
+7. Welche Filterparameter gibt es, um beispielsweise gezielt eine Fläche zu suchen?
