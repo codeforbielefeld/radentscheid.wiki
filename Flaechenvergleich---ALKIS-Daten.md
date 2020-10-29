@@ -9,3 +9,4 @@
   - Eindeutigkeit (z.B. ist eine etwaige Verkehrsfläche gleichbedeutend mit einem Rad-/Fußweg und Straße und kann man diese unterscheiden)
 4. Wie oft werden ALKIS Daten aktualisiert?
 5. Inwiefern unterscheiden sich Daten zu Verkehrsflächen aus ALKIS zu Daten aus ATKIS
+6. Wie können solche öffentlich zugänglichen Daten weiterverwendet oder geändert werden?
