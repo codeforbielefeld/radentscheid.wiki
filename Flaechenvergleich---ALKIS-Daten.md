@@ -3,3 +3,9 @@
 
 1. Welche Tools gibt es zur Verarbeitung von ALKIS Daten?
 2. Wie würde ich alle Flächen zu einer speziellen Straße bekommen?
+3. Inwiefern lassen sich ALKIS Daten weiterverarbeiten, z.B. hinsichtlich
+  - Lage-/Größengenauigkeit
+  - Kategorisierung
+  - Eindeutigkeit (z.B. ist eine etwaige Verkehrsfläche gleichbedeutend mit einem Rad-/Fußweg und Straße und kann man diese unterscheiden)
+4. Wie oft werden ALKIS Daten aktualisiert?
+5. Inwiefern unterscheiden sich Daten zu Verkehrsflächen aus ALKIS zu Daten aus ATKIS
